@@ -4,7 +4,9 @@ Interaction designer in New Delhi. I make complex things simple to use.
 
 This repo holds my portfolio site and the ascii-reveal loading effect it runs on. Content loads in through a character grid, then decodes into place.
 
-<img src="assets/portfolio/hero-demo.gif" alt="The hero: my design license card decodes in through a character grid, then tilts in 3D under the cursor" width="100%">
+<a href="https://shubhi8008.github.io/Portafolio/"><img src="assets/portfolio/hero-demo.webp" alt="The hero: my profile card and headline decode in through a character grid" width="100%"></a>
+
+**[See it live](https://shubhi8008.github.io/Portafolio/)**: the animations below are recordings; the site runs the real effect. Click one to try it.
 
 **Case studies**
 
@@ -23,7 +25,7 @@ This repo holds my portfolio site and the ascii-reveal loading effect it runs on
 
 ## ascii-reveal: the loading effect
 
-<img src="assets/portfolio/connect-demo.gif" alt="Connect with me section: a LinkedIn profile card and a Spotify now-playing card load as ASCII dither skeletons, then decode in" width="100%">
+<a href="https://shubhi8008.github.io/Portafolio/#skeleton"><img src="assets/portfolio/connect-demo.webp" alt="Connect with me section: a LinkedIn profile card and a Spotify now-playing card load as ASCII dither skeletons, then decode in" width="100%"></a>
 
 <sub>Recorded from my portfolio: <code>&lt;AsciiSkeleton&gt;</code> while loading, then <code>&lt;AsciiReveal&gt;</code> decodes the data in.</sub>
 
@@ -96,7 +98,7 @@ Skeletons exist to paint instantly while data loads. `AsciiSkeleton` does exactl
 
 **1. Skeleton only.** A drop-in replacement for a gray skeleton. Content appears as normal when it arrives.
 
-<img src="assets/portfolio/about-demo.gif" alt="About me cards: my profile card, poster folio and experience timeline decode in through a character grid in a wave from the corner" width="100%">
+<a href="https://shubhi8008.github.io/Portafolio/#about"><img src="assets/portfolio/about-demo.webp" alt="About me cards: my profile card, poster folio and experience timeline decode in through a character grid in a wave from the corner" width="100%"></a>
 
 ```tsx
 import { AsciiSkeleton } from 'ascii-reveal';
@@ -106,7 +108,7 @@ import { AsciiSkeleton } from 'ascii-reveal';
 
 **2. Skeleton + reveal.** The skeleton paints first; when the data arrives, the real content decodes in (about 400 ms).
 
-<img src="assets/portfolio/about-skeleton-demo.gif" alt="About me cards: my profile card, poster folio and experience timeline show ASCII dither skeletons, then the real content decodes in" width="100%">
+<a href="https://shubhi8008.github.io/Portafolio/#about"><img src="assets/portfolio/about-skeleton-demo.webp" alt="About me cards: my profile card, poster folio and experience timeline show ASCII dither skeletons, then the real content decodes in" width="100%"></a>
 
 ```tsx
 import { AsciiReveal, AsciiSkeleton } from 'ascii-reveal';
@@ -170,7 +172,7 @@ Content that arrives in server-rendered HTML is never hidden on hydration: it's 
 
 Swap the shimmer for an animated ASCII mascot while data loads. It dissolves as the new content decodes in.
 
-<img src="assets/portfolio/work-demo.gif" alt="Selected case studies: Pull-Up, Jahota and Where Is My Train cards load behind an ASCII spider, pumpkin and bat, then the content decodes in" width="100%">
+<a href="https://shubhi8008.github.io/Portafolio/#work"><img src="assets/portfolio/work-demo.webp" alt="Selected case studies: Pull-Up, Jahota and Where Is My Train cards load behind an ASCII spider, pumpkin and bat, then the content decodes in" width="100%"></a>
 
 ```tsx
 <AsciiReveal loading={isLoading} mascot="spider">  {/* spider | ghost | pumpkin | bat */}

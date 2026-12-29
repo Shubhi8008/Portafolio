@@ -4,7 +4,7 @@ Interaction designer in New Delhi. I make complex things simple to use.
 
 This repo holds my portfolio site and the ascii-reveal loading effect it runs on. Content loads in through a character grid, then decodes into place.
 
-<a href="https://shubhi8008.github.io/Portafolio/"><img src="assets/portfolio/hero-demo.webp" alt="The hero: my profile card and headline decode in through a character grid" width="100%"></a>
+<a href="https://shubhi8008.github.io/Portafolio/"><img src="assets/portfolio/hero-demo.webp" alt="The hero: my design license card tilts to follow the cursor" width="100%"></a>
 
 **[See it live](https://shubhi8008.github.io/Portafolio/)**: the animations below are recordings; the site runs the real effect. Click one to try it.
 
@@ -16,7 +16,8 @@ This repo holds my portfolio site and the ascii-reveal loading effect it runs on
 
 **Structure**
 
-- `demo/` is the portfolio site (React + Vite). Run it with `npm ci && npm run build`, then `cd demo && npm ci && npm run dev`.
+- `site/` is the built portfolio that GitHub Pages publishes.
+- `demo/` is the earlier demo source (React + Vite). Run it with `npm ci && npm run build`, then `cd demo && npm ci && npm run dev`.
 - `src/` and `dist/` hold the ascii-reveal loading effect, documented below.
 
 **Contact:** shubham.raghav205@gmail.com · [LinkedIn](https://www.linkedin.com/in/shubham-singh-93215421a/)
@@ -108,7 +109,7 @@ import { AsciiSkeleton } from 'ascii-reveal';
 
 **2. Skeleton + reveal.** The skeleton paints first; when the data arrives, the real content decodes in (about 400 ms).
 
-<a href="https://shubhi8008.github.io/Portafolio/#about"><img src="assets/portfolio/about-skeleton-demo.webp" alt="About me cards: my profile card, poster folio and experience timeline show ASCII dither skeletons, then the real content decodes in" width="100%"></a>
+<a href="https://shubhi8008.github.io/Portafolio/#skeleton"><img src="assets/portfolio/about-skeleton-demo.webp" alt="Poster folio carousel: an ASCII dither skeleton, then the posters decode in" width="100%"></a>
 
 ```tsx
 import { AsciiReveal, AsciiSkeleton } from 'ascii-reveal';
